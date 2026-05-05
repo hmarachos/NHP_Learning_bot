@@ -12,6 +12,7 @@ AI-driven Telegram-бот для обучения сотрудников нов�
 
 ## Что умеет бот
 
+
 - попросить имя сотрудника;
 - провести обучение по `TRAINING_TOPIC` и `TRAINING_MATERIAL`;
 - провести тест из `QUIZ_QUESTION_COUNT` вопросов;
